@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Go
+*.exe
+*.test
+*.out
+
+# macOS
+.DS_Store
